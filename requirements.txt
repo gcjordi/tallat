@@ -1,6 +1,6 @@
 # Dependències de tallat (Python 3.11).
 # Versions fixades perquè funcioni també en Macs Intel (torch 2.2.2 és l'última amb paquets per a Intel).
-torch==2.2.2
+torch==2.13.0
 torchaudio==2.2.2
 numpy<2
 transformers<4.47
